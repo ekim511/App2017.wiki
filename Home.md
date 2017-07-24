@@ -24,7 +24,7 @@ Welcome to the App2017 wiki!
 #### Objective
 [explain the goal of the app]
 
-The goal of the GERMS app is to facilitate GERMS daily operations by providing a more detailed location of the patient being picked up, information about what bystanders can do while waiting for the EMS service to arrive, and information regarding who and when GERMS will arrive. 
+The goal of the GERMS app is to facilitate GERMS (Georgetown Emergency Response Medical Service) daily operations by providing a more detailed location of the patient being picked up, information about what bystanders can do while waiting for the EMS service to arrive, and information regarding who and when GERMS will arrive. 
 
 #### Audience
 [who is this app targeting?]
@@ -34,7 +34,10 @@ The app is targeting students of Georgetown who want to call GERMS.
 #### Experience
 [how will your users interact with this app?]
 
-The app will be used when a user wants to call GERMS and don't or can't give the operator their location.
+The app will be used when a user wants to call GERMS.
+User puts in phone number to verify. Then can call GERMS, call 911, or go to more info to get info about what bystanders can do while waiting for EMS to come.
+EMS provider signs in, looks at feed for patients close to them. Provider picks one and gets step by step directions to his/her location.
+
 
 [Back to top ^](#)
 
@@ -44,10 +47,24 @@ The app will be used when a user wants to call GERMS and don't or can't give the
 
 #### Screens
 * [list the different screens used in the app]
-Home Screen: call GERMS button, information navigation bar, 
+USER Side:
+On-Boarding: phone number verification
+Home Screen: call GERMS button. Navigation bar with call 911 button, home button, more info button
+911 button calls 911, home button gets you to GERMS button page, more info button goes to bystander guide screen
+Bystander Guide Screen: list of tips and information regarding what bystanders can do while waiting for EMT to arrive
+Maps Screen: after GERMS is called, uber style map appears displaying the fastest route GERMS can take to your location, ETA, name of EMT arriving, call EMS provider button, call 911 button. When EMT arrives, EMT will press button signaling patient was met and return to home screen.
+
+EMS Side:
+Home Screen: Sign in with Georgetown email. If not registered in GERMS email group, then display "User not found. Please sign in with your Net ID if you are a GERMS EMT.
+Live Feed Screen: Table view with cells including the location of patient, time call was dialed, distance from EMT to patient, status of case (open, EMT dispatched, completed), accept patient button (to signal that an EMT will take the patient)
+Maps Screen: step by step directions to patient location (Apple maps style), navigation bar with call dispatcher button, call patient button, etc.? When EMT has reached location, button signaling that the EMT has met the patient. Return to Live Feed Screen
+
 
 #### External services
 * [list which APIs or external services will your app use?]
+
+CoreLocation
+
 
 #### Views, View Controllers, and other Classes
 * Views
