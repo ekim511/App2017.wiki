@@ -34,9 +34,7 @@ The app is targeting students of Georgetown who want to call GERMS.
 #### Experience
 [how will your users interact with this app?]
 
-The app will be used when a user wants to call GERMS.
-User puts in phone number to verify. Then can call GERMS, call 911, or go to more info to get info about what bystanders can do while waiting for EMS to come.
-EMS provider signs in, looks at feed for patients close to them. Provider picks one and gets step by step directions to his/her location.
+The app will be used when a user wants to call GERMS. When first downloading the app, a user puts in their phone number to verify identity. Then can call GERMS, call 911, or go to more info to get info about what bystanders can do while waiting for EMS to come. EMS provider signs in, looks at feed for patients close to them. Provider picks one and gets step by step directions to his/her location.
 
 
 [Back to top ^](#)
@@ -46,45 +44,41 @@ EMS provider signs in, looks at feed for patients close to them. Provider picks 
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
-USER Side:
-On-Boarding: phone number verification
-Home Screen: call GERMS button. Navigation bar with call 911 button, home button, more info button
+USER SIDE:
+* On-Boarding: phone number verification
+* Home Screen: call GERMS button. Navigation bar with call 911 button, home button, more info button
 911 button calls 911, home button gets you to GERMS button page, more info button goes to bystander guide screen
-Bystander Guide Screen: list of tips and information regarding what bystanders can do while waiting for EMT to arrive
-Maps Screen: after GERMS is called, uber style map appears displaying the fastest route GERMS can take to your location, ETA, name of EMT arriving, call EMS provider button, call 911 button. When EMT arrives, EMT will press button signaling patient was met and return to home screen.
+* Bystander Guide Screen: list of tips and information regarding what bystanders can do while waiting for EMT to arrive
+* Maps Screen: after GERMS is called, uber style map appears displaying the fastest route GERMS can take to your location, ETA, name of EMT arriving, call EMS provider button, call 911 button. When EMT arrives, EMT will press button signaling patient was met and return to home screen.
 
-EMS Side:
-Home Screen: Sign in with Georgetown email. If not registered in GERMS email group, then display "User not found. Please sign in with your Net ID if you are a GERMS EMT.
-Live Feed Screen: Table view with cells including the location of patient, time call was dialed, distance from EMT to patient, status of case (open, EMT dispatched, completed), accept patient button (to signal that an EMT will take the patient)
-Maps Screen: step by step directions to patient location (Apple maps style), navigation bar with call dispatcher button, call patient button, etc.? When EMT has reached location, button signaling that the EMT has met the patient. Return to Live Feed Screen
+EMS SIDE:
+* Home Screen: Sign in with Georgetown email. If not registered in GERMS email group, then display "User not found. Please sign in with your Net ID if you are a GERMS EMT.
+* Live Feed Screen: Table view with cells including the location of patient, time call was dialed, distance from EMT to patient, status of case (open, EMT dispatched, completed), accept patient button (to signal that an EMT will take the patient)
+* Maps Screen: step by step directions to patient location (Apple maps style), navigation bar with call dispatcher button, call patient button, etc.? When EMT has reached location, button signaling that the EMT has met the patient. Return to Live Feed Screen
 
 
 #### External services
-* [list which APIs or external services will your app use?]
-
-CoreLocation
-Map Kit
-Sinch (phone number verification)
+* Firebase
+* CoreLocation
+* Map Kit / Google Maps
+* Sinch (phone number verification)
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * ADD THIS FOR CELLS
 * View Controllers
-  * [list all view controllers you will need]
-UserHomeScreenViewController
-UserMapViewController
-UserBystanderGuideViewController
-EMTSignInViewController
-EMTNewsFeedViewController
-EMTMapsViewController
+  * UserHomeScreenViewController DETAIL ALL OF THESE
+  * UserMapViewController
+  * UserBystanderGuideViewController
+  * EMTSignInViewController
+  * EMTNewsFeedViewController
+  * EMTMapsViewController
 
 * Other Classes
-  * [list any other classes you will need]
+  * INTERNAL SERVICES, EXTENSIONS, ETC
 
 #### Data models
-* [list all Firebase data models your app will need]
-Firebase
+* EMS Request
 
 [Back to top ^](#)
 
@@ -95,7 +89,11 @@ Firebase
 
 #### Week 1
 _planning your app_
-* [goals for the week]
+* MONDAY: EAT FOOD 3 HOURS
+* TUESDAY:
+* WEDNESDAY: 
+* THURSDAY:
+* FRIDAY: 
 
 #### Week 2
 _finishing a usable build_
