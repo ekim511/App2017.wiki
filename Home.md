@@ -24,17 +24,17 @@ Welcome to the App2017 wiki!
 #### Objective
 [explain the goal of the app]
 
-The goal of the GERMS app is to facilitate GERMS (Georgetown Emergency Response Medical Service) daily operations by providing a more detailed location of the patient being picked up, information about what bystanders can do while waiting for the EMS service to arrive, and information regarding who and when GERMS will arrive. 
+The goal of the GERMS app is to facilitate GERMS (Georgetown Emergency Response Medical Service) daily operations by providing a more detailed location of the patient being picked up, information about what bystanders can do while waiting for the EMTs to arrive, and information regarding who and when the EMTs will arrive. 
 
 #### Audience
 [who is this app targeting?]
 
-The app is targeting students of Georgetown who want to call GERMS.
+The app is targeting students of Georgetown who want to call GERMS. 
 
 #### Experience
 [how will your users interact with this app?]
 
-The app will be used when a user wants to call GERMS. When first downloading the app, a user puts in their phone number to verify identity. Then can call GERMS, call 911, or go to more info to get info about what bystanders can do while waiting for EMS to come. EMS provider signs in, looks at feed for patients close to them. Provider picks one and gets step by step directions to his/her location.
+The app will be used when a user wants to call GERMS. When first downloading the app, a user puts in their phone number to verify identity. Then can call GERMS, call 911, or go to more info to get info about what bystanders can do while waiting for EMS to come. EMT signs in, looks at feed for patients close to them. EMT picks one and gets step by step directions to his/her location.
 
 
 [Back to top ^](#)
@@ -65,17 +65,20 @@ EMS SIDE:
 
 #### Views, View Controllers, and other Classes
 * Views
-  * ADD THIS FOR CELLS
+  * PaitentCell in EMTNewsFeedViewController: displays patient location, time of call, distance from EMT, status of case (open, dispatched, completed), accept patient.
 * View Controllers
-  * UserHomeScreenViewController DETAIL ALL OF THESE
-  * UserMapViewController
-  * UserBystanderGuideViewController
-  * EMTSignInViewController
-  * EMTNewsFeedViewController
-  * EMTMapsViewController
+(all have GERMS header cell with logo of GERMS)
+  * UserVerificationViewController: input phone number, and verify with Sinch
+  * UserHomeScreenViewController: has call GERMS button, navigation tab controller with 911 button, home button, info button
+  * UserMapViewController: outputs map/location of EMT
+  * UserBystanderGuideViewController: output text with info of bystander guide
+  * EMTSignInViewController: Sign in with Georgetown ID for GERMS EMT
+  * EMTNewsFeedViewController: display cells for each patient
+  * EMTMapsViewController: outputs map/directions form EMT to patient
 
 * Other Classes
   * INTERNAL SERVICES, EXTENSIONS, ETC
+
 
 #### Data models
 * EMS Request
@@ -89,11 +92,11 @@ EMS SIDE:
 
 #### Week 1
 _planning your app_
-* MONDAY: EAT FOOD 3 HOURS
-* TUESDAY:
-* WEDNESDAY: 
-* THURSDAY:
-* FRIDAY: 
+* MONDAY: App Design Document (9-5)
+* TUESDAY: Learn how to implement phone number verification and apple maps for directions (9-12), Phone call with GERMS leadership (12-12:30), Finalize wireframe with GERMS input (1-2), Start user side storyboard (2-5).
+* WEDNESDAY: Implement phone number verification into UserHomeScreenViewController (9-12), Setup logic of call GERMS button (1-3), Setup navigation tab controller and respective view controllers (3-5).
+* THURSDAY: Implement maps functionality in UserMapViewController (9-12), Implement respective buttons of UserMapViewController (1-5)
+* FRIDAY: Create UserBystanderGuideViewController with content.
 
 #### Week 2
 _finishing a usable build_
