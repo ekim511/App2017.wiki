@@ -64,18 +64,27 @@ Maps Screen: step by step directions to patient location (Apple maps style), nav
 * [list which APIs or external services will your app use?]
 
 CoreLocation
-
+Map Kit
+Sinch (phone number verification)
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
 * View Controllers
   * [list all view controllers you will need]
+UserHomeScreenViewController
+UserMapViewController
+UserBystanderGuideViewController
+EMTSignInViewController
+EMTNewsFeedViewController
+EMTMapsViewController
+
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
 * [list all Firebase data models your app will need]
+Firebase
 
 [Back to top ^](#)
 
