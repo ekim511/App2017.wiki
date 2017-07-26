@@ -95,15 +95,15 @@ _planning your app_
 * MONDAY: App Design Document (9-5)
 * TUESDAY: Learn how to implement phone number verification and apple maps for directions (9-12), Phone call with GERMS leadership (12-12:30), Finalize wireframe with GERMS input (1-2), Start user side storyboard (2-5).
 * WEDNESDAY: Setup logic of call GERMS button (1-3), Setup navigation tab controller and respective view controllers, Figure out how to get direction info and display in a table view (3-5).
-*THURSDAY: Finish display of table view of directions in MapsViewController (9-11), Draw out app architecture (11-12), Format table view of directions and view for info about EMT picking up patient + ETA (1-4), Figure out structure of users (EMT vs. user vs. admin)(4-5).
-*Friday: Implement phone number verification/creating accounts from phone numbers (9-5).
+* THURSDAY: Finish display of table view of directions in MapsViewController (9-11), Draw out app architecture (11-12), Format table view of directions and view for info about EMT picking up patient + ETA (1-4), Figure out structure of users (EMT vs. user vs. admin)(4-5).
+* Friday: Implement phone number verification/creating accounts from phone numbers (9-5).
 #### Week 2
 _finishing a usable build_
-*MONDAY: Find/figure out how to have live locations of two different users as both the origin and destination (9-12).  
-*TUESDAY:
-*WEDNESDAY:
-*THURSDAY:
-*FRIDAY: Fill UserBystanderGuideViewController with GERMS created content.
+* MONDAY: Find/figure out how to have live locations of two different users as both the origin and destination (9-12).  
+* TUESDAY:
+* WEDNESDAY:
+* THURSDAY:
+* FRIDAY: Fill UserBystanderGuideViewController with GERMS created content.
 * [goals for the week, should be finishing a usable app]
 
 #### Week 3
